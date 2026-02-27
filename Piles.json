@@ -1,0 +1,33 @@
+{
+  "$schema": "https://raw.githubusercontent.com/ova450/JsonSchemes/refs/heads/master/PilesSchema_Combined.json#",
+  "piles": [
+    [
+      1,
+      "vendor_",
+      "AND",
+      [],
+      "OR"
+    ],
+    [
+      2,
+      "category_",
+      "AND",
+      [ 10, -5, "g" ],
+      "OR"
+    ],
+    [
+      3,
+      "",
+      "AND",
+      [ 100 ],
+      "AND"
+    ],
+    [
+      4,
+      null,
+      "OR",
+      [ -1, -2, -3 ],
+      "OR"
+    ]
+  ]
+}
